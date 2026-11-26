@@ -13,7 +13,7 @@ import Icon from './Icon.astro';
 import { site } from '../lib/site';
 import { waLink, pesanPenawaran } from '../lib/whatsapp';
 
-const POSTER = '/pricelist-omoda-jaecoo.webp';
+const POSTER = '/gaw-2026-semarang.webp';
 const wa = waLink(
   site.whatsapp,
   `${pesanPenawaran(site)}\n\nSaya lihat pricelist terbaru di website.`,
@@ -26,8 +26,8 @@ const wa = waLink(
       <Icon name="close" size={20} />
     </button>
     <div class="ppop-scroll">
-      <img class="ppop-img" src={POSTER} width="1000" height="1419"
-         alt="Pricelist terbaru OMODA dan JAECOO Semarang: OMODA 04 EV open pre-book, JAECOO J8 SHS, J7 SHS, dan J5 EV."
+      <img class="ppop-img" src={POSTER} width="1000" height="1415"
+         alt="Poster GAIKINDO Auto Week 2026 OMODA JAECOO Sun Semarang. 23 Mall Semarang, 25-29 November 2026. Bonus: free body kit J5 EV Premium senilai 20 juta, free physical button 2 juta, harga khusus wall charge 3in1, dan free subwoofer 3 juta."
          loading="eager" decoding="async" />
     </div>
     <a class="ppop-wa" href={wa} target="_blank" rel="noopener noreferrer">
