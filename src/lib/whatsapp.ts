@@ -7,6 +7,15 @@ import type { SiteConfig } from './types';
 import type { CicilanResult } from './credit';
 import { formatRupiah } from './format';
 
+/* MEREK TIDAK DITULIS DI PESAN, dan itu disengaja.
+
+   Dealer ini membawa dua merek. Versi sebelumnya menulis "JAECOO" mati lalu
+   menempelkan `car.nama` yang SUDAH bermerek, sehingga hasilnya berlipat
+   ("test drive JAECOO JAECOO J5 EV") dan untuk model OMODA justru salah
+   ("test drive JAECOO OMODA O4 EV"). Ini pesan yang benar-benar dikirim
+   pelanggan, jadi salahnya terbaca orang.
+
+   `nama` di cars.json sudah memuat mereknya. Itu satu-satunya sumbernya. */
 /** Susun URL wa.me dengan pesan ter-encode. number = E.164 tanpa '+'. */
 export function waLink(number: string, message: string): string {
   const n = number.replace(/[^0-9]/g, '');
@@ -17,7 +26,7 @@ export function waLink(number: string, message: string): string {
 export function pesanPenawaran(site: SiteConfig, modelNama?: string): string {
   const ref = modelNama ? ` ${modelNama}` : '';
   return (
-    `Halo ${site.salesName}, saya tertarik dengan JAECOO${ref}.\n` +
+    `Halo ${site.salesName}, saya tertarik dengan${ref || ' mobil di dealer Anda'}.\n` +
     `Boleh minta penawaran harga OTR ${site.address.locality} dan info lebih lanjut?`
   );
 }
@@ -29,7 +38,7 @@ export function pesanSimulasiKredit(
   r: CicilanResult,
 ): string {
   return (
-    `Halo ${site.salesName}, saya mau lanjut simulasi kredit JAECOO ${modelNama}:\n` +
+    `Halo ${site.salesName}, saya mau lanjut simulasi kredit ${modelNama}:\n` +
     `- Harga OTR: ${formatRupiah(r.otr)}\n` +
     `- DP ${r.dpPct}%: ${formatRupiah(r.dp)}\n` +
     `- Tenor: ${r.tenorYears} tahun (${r.tenorMonths} bulan)\n` +
@@ -43,7 +52,7 @@ export function pesanTestDrive(
   site: SiteConfig,
   data: { nama?: string; mobil: string; rencana?: string; bayar?: string },
 ): string {
-  const baris = [`Halo ${site.salesName}, saya ingin test drive JAECOO ${data.mobil}.`];
+  const baris = [`Halo ${site.salesName}, saya ingin test drive ${data.mobil}.`];
   if (data.nama) baris.push(`- Nama: ${data.nama}`);
   baris.push(`- Model: ${data.mobil}`);
   if (data.rencana) baris.push(`- Rencana beli: ${data.rencana}`);

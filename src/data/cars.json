@@ -2,14 +2,14 @@
   {
     "slug": "omoda-o4-ev",
     "nama": "OMODA O4 EV",
-    "namaPendek": "04 EV",
+    "namaPendek": "O4 EV",
     "kategori": "SUV Listrik",
     "powertrain": "ev",
     "status": "pre-order",
     "tagline": "Cyber Mecha Design berpadu AI Smart Cockpit. Dibuka pre-book resmi untuk wilayah Semarang.",
     "varian": [
       {
-        "nama": "04 EV",
+        "nama": "O4 EV",
         "hargaOtr": null
       }
     ],
