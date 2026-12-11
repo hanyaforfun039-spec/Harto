@@ -15,7 +15,7 @@ export const specsOverride: Record<string, SpecGroup[]> = {
      model tidak menyebut spesifikasi berbeda di dua situs milik dealer yang
      sama. ADAS sengaja hanya disebut jumlahnya: 18 fitur itu set milik OMODA,
      berbeda dari 19 fitur JAECOO yang namanya terdaftar di adasGroups. */
-  'omoda-04-ev': [
+  'omoda-o4-ev': [
     {
       kategori: 'Motor & Performa',
       items: [
@@ -232,7 +232,7 @@ export const specsOverride: Record<string, SpecGroup[]> = {
 
 /* Pesan singkat per model (hero) — dipakai carousel beranda & hero halaman model. */
 export const heroPesan: Record<string, string> = {
-  'omoda-04-ev': 'Cyber Mecha Design with AI Smart Cockpit',
+  'omoda-o4-ev': 'Cyber Mecha Design with AI Smart Cockpit',
   'j7-shs': 'Premium SUV with Hybrid Technology',
   j5: 'Urban Compact SUV with Advanced Technology',
   'j8-ardis': 'Powerful & Sophisticated Design',
