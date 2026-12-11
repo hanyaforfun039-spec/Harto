@@ -28,7 +28,7 @@ export function merek(car: Car): 'OMODA' | 'JAECOO' {
   return /^omoda/i.test(car.nama) ? 'OMODA' : 'JAECOO';
 }
 
-/** Nama lengkap berikut mereknya, mis. "JAECOO J8 ARDIS" / "OMODA 04 EV". */
+/** Nama lengkap berikut mereknya, mis. "JAECOO J8 ARDIS" / "OMODA O4 EV". */
 export function namaBermerek(car: Car): string {
   const m = merek(car);
   return car.nama.toUpperCase().startsWith(m) ? car.nama : `${m} ${car.nama}`;

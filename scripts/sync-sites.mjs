@@ -91,7 +91,7 @@ function toConfig(d, p, lokal) {
     heroHeadline: d.hero_headline,
     /* lineup SENGAJA diambil dari site.json lokal, bukan Supabase.
        Daftar mobil kini hardcode di repo (termasuk model yang belum ada di
-       tabel Supabase, mis. OMODA 04). Menariknya dari dealer.lineup akan
+       tabel Supabase, mis. OMODA O4). Menariknya dari dealer.lineup akan
        menghapus model-model itu diam-diam pada build berikutnya. */
     lineup: lokal?.lineup ?? d.lineup,
     featuredSlug: d.featured_slug,

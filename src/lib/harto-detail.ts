@@ -11,7 +11,7 @@ export interface SpecGroup {
 
 /* Spesifikasi lengkap per model (dikelompokkan agar rapi & mudah dibaca). */
 export const specsOverride: Record<string, SpecGroup[]> = {
-  /* Angka OMODA 04 EV disamakan dengan situs Dealer & AndreOmoda supaya satu
+  /* Angka OMODA O4 EV disamakan dengan situs Dealer & AndreOmoda supaya satu
      model tidak menyebut spesifikasi berbeda di dua situs milik dealer yang
      sama. ADAS sengaja hanya disebut jumlahnya: 18 fitur itu set milik OMODA,
      berbeda dari 19 fitur JAECOO yang namanya terdaftar di adasGroups. */

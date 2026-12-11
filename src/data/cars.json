@@ -1,7 +1,7 @@
 [
   {
     "slug": "omoda-04-ev",
-    "nama": "OMODA 04 EV",
+    "nama": "OMODA O4 EV",
     "namaPendek": "04 EV",
     "kategori": "SUV Listrik",
     "powertrain": "ev",
@@ -51,31 +51,31 @@
     ],
     "foto": {
       "hero": {
-        "alt": "OMODA 04 EV biru tampak tiga perempat depan.",
+        "alt": "OMODA O4 EV biru tampak tiga perempat depan.",
         "src": "/og-omoda-04.webp"
       },
       "galeri": [
         {
-          "alt": "OMODA 04 EV biru di ruang pamer.",
+          "alt": "OMODA O4 EV biru di ruang pamer.",
           "src": "/omoda-04-showroom.webp"
         },
         {
-          "alt": "OMODA 04 EV biru di panggung peluncuran.",
+          "alt": "OMODA O4 EV biru di panggung peluncuran.",
           "src": "/omoda-04-panggung.jpeg"
         }
       ]
     },
     "faq": [
       {
-        "q": "Berapa harga OMODA 04 EV di Semarang?",
-        "a": "OMODA 04 EV masih dalam masa pre-book, jadi harga OTR resminya belum diumumkan. Hubungi via WhatsApp untuk didaftarkan lebih dulu dan mendapat kabar begitu harganya keluar."
+        "q": "Berapa harga OMODA O4 EV di Semarang?",
+        "a": "OMODA O4 EV masih dalam masa pre-book, jadi harga OTR resminya belum diumumkan. Hubungi via WhatsApp untuk didaftarkan lebih dulu dan mendapat kabar begitu harganya keluar."
       },
       {
         "q": "Apa itu pre-book dan apa untungnya?",
         "a": "Pre-book adalah pemesanan awal sebelum peluncuran resmi. Pemesan awal mendapat prioritas alokasi unit dan pilihan warna, karena kuota unit pertama terbatas."
       },
       {
-        "q": "Berapa jarak tempuh OMODA 04 EV sekali pengisian?",
+        "q": "Berapa jarak tempuh OMODA O4 EV sekali pengisian?",
         "a": "Hingga 553 km berdasarkan pengujian NEDC, dari baterai 65,05 kWh. Jarak nyata bisa berbeda tergantung gaya berkendara, muatan, dan kondisi jalan."
       },
       {
