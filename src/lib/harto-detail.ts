@@ -27,8 +27,8 @@ export const specsOverride: Record<string, SpecGroup[]> = {
     {
       kategori: 'Baterai & Jarak Tempuh',
       items: [
-        { label: 'Kapasitas Baterai', value: '65,05 kWh (LFP)' },
-        { label: 'Jarak Tempuh (NEDC)', value: '553 km' },
+        { label: 'Kapasitas Baterai', value: 'LFP, dua pilihan kapasitas' },
+        { label: 'Jarak Tempuh', value: '400 km / 600 km' },
         { label: 'Pengisian Cepat', value: 'DC fast charging' },
       ],
     },

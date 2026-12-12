@@ -6,14 +6,19 @@
     "kategori": "SUV Listrik",
     "powertrain": "ev",
     "status": "pre-order",
-    "tagline": "Cyber Mecha Design berpadu AI Smart Cockpit. Dibuka pre-book resmi untuk wilayah Semarang.",
+    "tagline": "Cyber Mecha Design dengan AI Smart Cockpit. Dua pilihan jangkauan, 400 km dan 600 km, dengan harga OTR yang sudah resmi.",
     "varian": [
       {
-        "nama": "O4 EV",
-        "hargaOtr": null
+        "nama": "O4 EV 400 km",
+        "hargaOtr": 344900000,
+        "highlight": true
+      },
+      {
+        "nama": "O4 EV 600 km",
+        "hargaOtr": 374900000
       }
     ],
-    "hargaCatatan": "Harga OTR resmi diumumkan menjelang peluncuran. Daftar pre-book untuk mengamankan alokasi unit.",
+    "hargaCatatan": "Harga OTR resmi: Rp 344.900.000 untuk jangkauan 400 km dan Rp 374.900.000 untuk 600 km. Pre-order dibuka — pemesanan sekarang mengamankan alokasi unit beserta bonusnya.",
     "specs": [
       {
         "icon": "power",
@@ -28,12 +33,12 @@
       {
         "icon": "range",
         "label": "Jarak Tempuh",
-        "value": "553 km (NEDC)"
+        "value": "400 km / 600 km"
       },
       {
         "icon": "battery",
         "label": "Baterai",
-        "value": "65,05 kWh LFP"
+        "value": "LFP, dua pilihan kapasitas"
       },
       {
         "icon": "fuel",
@@ -76,7 +81,7 @@
       },
       {
         "q": "Berapa jarak tempuh OMODA O4 EV sekali pengisian?",
-        "a": "Hingga 553 km berdasarkan pengujian NEDC, dari baterai 65,05 kWh. Jarak nyata bisa berbeda tergantung gaya berkendara, muatan, dan kondisi jalan."
+        "a": "Tersedia dua pilihan: 400 km dan 600 km. Jarak nyata bisa berbeda tergantung gaya berkendara, muatan, dan kondisi jalan."
       },
       {
         "q": "Warna apa saja yang tersedia?",

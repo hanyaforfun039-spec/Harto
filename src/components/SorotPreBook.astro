@@ -14,7 +14,8 @@
    ============================================================================ */
 import Button from './Button.astro';
 import type { SiteConfig } from '../lib/types';
-import { getLineup, sedangPreOrder, catatanHarga } from '../lib/cars';
+import { getLineup, sedangPreOrder, catatanHarga, hargaMulai, hargaTertinggi } from '../lib/cars';
+import { formatRupiah } from '../lib/format';
 import { linkPreOrder } from '../lib/whatsapp';
 
 interface Props { site: SiteConfig }
@@ -23,6 +24,21 @@ const { site } = Astro.props;
 /* Model pre-book pertama di lineup. Tidak ada -> segmen tidak dirender. */
 const car = getLineup(site).find(sedangPreOrder);
 const detail = car ? `/mobil/${car.slug}` : '#';
+
+/* HARGA DITAMPILKAN BEGITU ADA, walau statusnya masih pre-book.
+   Semula segmen ini selalu menampilkan catatanHarga, karena model pre-book
+   memang belum berharga. Setelah harga resmi OMODA O4 EV keluar, menampilkan
+   catatan di tempat yang bisa diisi angka justru menyembunyikan satu-satunya
+   hal yang dicari orang -- dan angkanya ada dua, jadi rentangnya disebut
+   lengkap, bukan cuma yang termurah. */
+const rendah = car ? hargaMulai(car) : null;
+const tinggi = car ? hargaTertinggi(car) : null;
+const teksHargaSorot =
+  rendah === null
+    ? null
+    : tinggi !== null && tinggi !== rendah
+      ? `${formatRupiah(rendah)} – ${formatRupiah(tinggi)}`
+      : formatRupiah(rendah);
 ---
 {car && (
   <section class="sorot" aria-labelledby="sorot-h">
@@ -44,7 +60,9 @@ const detail = car ? `/mobil/${car.slug}` : '#';
           <h2 class="sorot-title" id="sorot-h">{car.nama}</h2>
           <p class="sorot-sub">{car.kategori}</p>
           <p class="sorot-desc">{car.tagline}</p>
-          <p class="sorot-note">{catatanHarga(car)}</p>
+          {teksHargaSorot
+            ? <p class="sorot-harga">{teksHargaSorot} <span class="sorot-harga-ket">OTR Jawa Tengah</span></p>
+            : <p class="sorot-note">{catatanHarga(car)}</p>}
 
           <div class="sorot-cta">
             <Button href={linkPreOrder(site, car.nama)} variant="primary" iconLeft="whatsapp" target="_blank">
@@ -106,6 +124,18 @@ const detail = car ? `/mobil/${car.slug}` : '#';
     margin-top: var(--space-sm);
     max-width: 56ch;
     line-height: 1.6;
+  }
+  .sorot-harga {
+    font-size: var(--step-2);
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0;
+  }
+  .sorot-harga-ket {
+    display: block;
+    font-size: var(--step--1);
+    font-weight: 400;
+    opacity: 0.7;
   }
   .sorot-note {
     margin-top: var(--space-2xs);
